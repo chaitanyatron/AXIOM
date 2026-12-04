@@ -181,6 +181,8 @@ if st.button(
         status.success("Scientific analysis completed.")
 
     except Exception as error:
+        import traceback
+        traceback.print_exc()
         status.error(
             f"Analysis failed: {type(error).__name__}"
         )
