@@ -1,0 +1,12 @@
+streamlit
+pymupdf
+google-genai
+python-dotenv
+pandas
+numpy
+requests
+sentence-transformers
+networkx
+pyvis
+plotly
+scikit-learn
